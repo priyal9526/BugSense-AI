@@ -1,0 +1,19 @@
+
+BUGSENSE AI - TRAINED MODEL INFORMATION
+
+Model Name: Logistic Regression
+
+Vectorization: TF-IDF
+
+Total Classes: 10
+
+Error Classes:
+['AttributeError', 'FileNotFoundError', 'IndexError', 'KeyError', 'ModuleNotFoundError', 'NameError', 'SyntaxError', 'TypeError', 'ValueError', 'ZeroDivisionError']
+
+Classifier File:
+D:\PriyalProject\BugSense_AI\models\error_classifier.pkl
+
+Vectorizer File:
+D:\PriyalProject\BugSense_AI\models\tfidf_vectorizer.pkl
+
+Model Status: Successfully Saved

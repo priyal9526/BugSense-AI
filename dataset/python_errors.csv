@@ -1,0 +1,501 @@
+error_message,error_type,solution
+missing key 'count',KeyError,Check whether the requested key exists in the dictionary.
+Python package 'marks' is not installed,ModuleNotFoundError,Install the missing Python module using pip.
+name 'total' does not exist,NameError,Check whether the variable is defined before using it.
+dictionary key 'price' not found,KeyError,Check whether the requested key exists in the dictionary.
+can only concatenate str (not int) to str,TypeError,Check the data types and convert values if necessary.
+object of type int has no len(),TypeError,Check the data types and convert values if necessary.
+missing file 'total',FileNotFoundError,Check the file path and confirm that the file exists.
+could not convert string to float: 'count',ValueError,Check the input value and ensure it has the expected format.
+object of type int has no len(),TypeError,Check the data types and convert values if necessary.
+file path 'marks' is invalid,FileNotFoundError,Check the file path and confirm that the file exists.
+'marks' object has no attribute 'append',AttributeError,Check whether the object supports the requested attribute or method.
+attribute 'total' does not exist,AttributeError,Check whether the object supports the requested attribute or method.
+not all arguments converted during string formatting,TypeError,Check the data types and convert values if necessary.
+too many values to unpack,ValueError,Check the input value and ensure it has the expected format.
+expected an expression before 'count',SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+unsupported operand type for count,TypeError,Check the data types and convert values if necessary.
+missing Python package 'marks',ModuleNotFoundError,Install the missing Python module using pip.
+missing key 'marks',KeyError,Check whether the requested key exists in the dictionary.
+invalid value provided: 'total',ValueError,Check the input value and ensure it has the expected format.
+division by zero,ZeroDivisionError,Check the denominator and never divide by zero.
+missing method 'marks',AttributeError,Check whether the object supports the requested attribute or method.
+unable to locate 'total',FileNotFoundError,Check the file path and confirm that the file exists.
+attempted modulo by zero,ZeroDivisionError,Check the denominator and never divide by zero.
+import failed for module 'count',ModuleNotFoundError,Install the missing Python module using pip.
+NameError: name 'student' is not defined,NameError,Check whether the variable is defined before using it.
+unexpected EOF while parsing student,SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+invalid value for conversion: 'count',ValueError,Check the input value and ensure it has the expected format.
+invalid choice: 'marks',ValueError,Check the input value and ensure it has the expected format.
+invalid value for conversion: 'total',ValueError,Check the input value and ensure it has the expected format.
+invalid value provided: 'price',ValueError,Check the input value and ensure it has the expected format.
+list assignment index out of range,IndexError,Check the list or sequence index before accessing it.
+missing key 'student',KeyError,Check whether the requested key exists in the dictionary.
+not enough values to unpack,ValueError,Check the input value and ensure it has the expected format.
+variable 'price' not found,NameError,Check whether the variable is defined before using it.
+denominator cannot be zero,ZeroDivisionError,Check the denominator and never divide by zero.
+name 'price' was not declared,NameError,Check whether the variable is defined before using it.
+undefined object attribute 'count',AttributeError,Check whether the object supports the requested attribute or method.
+str object is not callable,TypeError,Check the data types and convert values if necessary.
+invalid choice: 'student',ValueError,Check the input value and ensure it has the expected format.
+'price',KeyError,Check whether the requested key exists in the dictionary.
+missing Python package 'count',ModuleNotFoundError,Install the missing Python module using pip.
+too many values to unpack,ValueError,Check the input value and ensure it has the expected format.
+'count',KeyError,Check whether the requested key exists in the dictionary.
+requested key 'student' is missing,KeyError,Check whether the requested key exists in the dictionary.
+required module 'student' is missing,ModuleNotFoundError,Install the missing Python module using pip.
+array index out of range,IndexError,Check the list or sequence index before accessing it.
+index out of bounds,IndexError,Check the list or sequence index before accessing it.
+specified file does not exist: 'price',FileNotFoundError,Check the file path and confirm that the file exists.
+requested key 'total' is missing,KeyError,Check whether the requested key exists in the dictionary.
+unknown dictionary key 'total',KeyError,Check whether the requested key exists in the dictionary.
+"must be str, not int",TypeError,Check the data types and convert values if necessary.
+can only concatenate str and str,TypeError,Check the data types and convert values if necessary.
+cannot access attribute 'count',AttributeError,Check whether the object supports the requested attribute or method.
+No such file or directory: 'marks',FileNotFoundError,Check the file path and confirm that the file exists.
+can only concatenate str (not int) to str,TypeError,Check the data types and convert values if necessary.
+missing dictionary entry 'count',KeyError,Check whether the requested key exists in the dictionary.
+division by zero is not allowed,ZeroDivisionError,Check the denominator and never divide by zero.
+invalid list index,IndexError,Check the list or sequence index before accessing it.
+sequence index out of range,IndexError,Check the list or sequence index before accessing it.
+module 'marks' not found,ModuleNotFoundError,Install the missing Python module using pip.
+unable to find key 'total',KeyError,Check whether the requested key exists in the dictionary.
+unable to find module 'total',ModuleNotFoundError,Install the missing Python module using pip.
+undefined name 'student',NameError,Check whether the variable is defined before using it.
+missing key 'total',KeyError,Check whether the requested key exists in the dictionary.
+name 'count' is not defined,NameError,Check whether the variable is defined before using it.
+not all arguments converted during string formatting,TypeError,Check the data types and convert values if necessary.
+No such file or directory: 'count',FileNotFoundError,Check the file path and confirm that the file exists.
+dictionary has no key 'marks',KeyError,Check whether the requested key exists in the dictionary.
+unable to find module 'count',ModuleNotFoundError,Install the missing Python module using pip.
+invalid syntax near 'marks',SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+not all arguments converted during string formatting,TypeError,Check the data types and convert values if necessary.
+unterminated string literal near 'marks',SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+cannot perform division with zero divisor,ZeroDivisionError,Check the denominator and never divide by zero.
+cannot find the file 'total',FileNotFoundError,Check the file path and confirm that the file exists.
+'student' object has no attribute 'split',AttributeError,Check whether the object supports the requested attribute or method.
+'marks' object has no attribute 'split',AttributeError,Check whether the object supports the requested attribute or method.
+dictionary has no key 'student',KeyError,Check whether the requested key exists in the dictionary.
+file path 'count' is invalid,FileNotFoundError,Check the file path and confirm that the file exists.
+invalid value provided: 'marks',ValueError,Check the input value and ensure it has the expected format.
+list assignment index out of range,IndexError,Check the list or sequence index before accessing it.
+variable 'price' is not defined,NameError,Check whether the variable is defined before using it.
+NameError: name 'price' is not defined,NameError,Check whether the variable is defined before using it.
+missing method 'student',AttributeError,Check whether the object supports the requested attribute or method.
+invalid value for conversion: 'price',ValueError,Check the input value and ensure it has the expected format.
+required module 'price' is missing,ModuleNotFoundError,Install the missing Python module using pip.
+class has no attribute 'total',AttributeError,Check whether the object supports the requested attribute or method.
+failed to open 'total',FileNotFoundError,Check the file path and confirm that the file exists.
+"must be str, not int",TypeError,Check the data types and convert values if necessary.
+class has no attribute 'price',AttributeError,Check whether the object supports the requested attribute or method.
+cannot access name 'price',NameError,Check whether the variable is defined before using it.
+unsupported operand types for addition,TypeError,Check the data types and convert values if necessary.
+unable to find key 'count',KeyError,Check whether the requested key exists in the dictionary.
+float division by zero,ZeroDivisionError,Check the denominator and never divide by zero.
+could not convert string to float: 'student',ValueError,Check the input value and ensure it has the expected format.
+unable to find key 'student',KeyError,Check whether the requested key exists in the dictionary.
+can only concatenate str and str,TypeError,Check the data types and convert values if necessary.
+list index out of range,IndexError,Check the list or sequence index before accessing it.
+attribute 'count' does not exist,AttributeError,Check whether the object supports the requested attribute or method.
+module 'count' is unavailable,ModuleNotFoundError,Install the missing Python module using pip.
+dictionary key 'total' not found,KeyError,Check whether the requested key exists in the dictionary.
+could not convert string to integer,ValueError,Check the input value and ensure it has the expected format.
+cannot import module 'student',ModuleNotFoundError,Install the missing Python module using pip.
+invalid literal for float conversion,ValueError,Check the input value and ensure it has the expected format.
+No module named 'marks',ModuleNotFoundError,Install the missing Python module using pip.
+"must be str, not int",TypeError,Check the data types and convert values if necessary.
+unable to locate 'marks',FileNotFoundError,Check the file path and confirm that the file exists.
+unknown dictionary key 'price',KeyError,Check whether the requested key exists in the dictionary.
+module 'marks' is unavailable,ModuleNotFoundError,Install the missing Python module using pip.
+'marks',KeyError,Check whether the requested key exists in the dictionary.
+cannot open file 'marks',FileNotFoundError,Check the file path and confirm that the file exists.
+undefined name 'marks',NameError,Check whether the variable is defined before using it.
+module 'student' is unavailable,ModuleNotFoundError,Install the missing Python module using pip.
+str object is not callable,TypeError,Check the data types and convert values if necessary.
+tuple index out of range,IndexError,Check the list or sequence index before accessing it.
+failed to open 'marks',FileNotFoundError,Check the file path and confirm that the file exists.
+invalid syntax after 'count',SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+class has no attribute 'marks',AttributeError,Check whether the object supports the requested attribute or method.
+dictionary key 'marks' not found,KeyError,Check whether the requested key exists in the dictionary.
+name 'price' is unknown,NameError,Check whether the variable is defined before using it.
+value must be a valid number,ValueError,Check the input value and ensure it has the expected format.
+NameError: name 'marks' is not defined,NameError,Check whether the variable is defined before using it.
+cannot divide student by zero,ZeroDivisionError,Check the denominator and never divide by zero.
+invalid syntax after 'total',SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+could not convert string to integer,ValueError,Check the input value and ensure it has the expected format.
+float division by zero,ZeroDivisionError,Check the denominator and never divide by zero.
+'price' object has no attribute 'append',AttributeError,Check whether the object supports the requested attribute or method.
+cannot perform division with zero divisor,ZeroDivisionError,Check the denominator and never divide by zero.
+missing dictionary entry 'marks',KeyError,Check whether the requested key exists in the dictionary.
+invalid list index,IndexError,Check the list or sequence index before accessing it.
+unable to locate 'count',FileNotFoundError,Check the file path and confirm that the file exists.
+unable to locate 'student',FileNotFoundError,Check the file path and confirm that the file exists.
+name 'student' is not defined,NameError,Check whether the variable is defined before using it.
+undefined variable 'marks',NameError,Check whether the variable is defined before using it.
+invalid syntax after 'marks',SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+float division by zero,ZeroDivisionError,Check the denominator and never divide by zero.
+unsupported operand types for addition,TypeError,Check the data types and convert values if necessary.
+division by zero,ZeroDivisionError,Check the denominator and never divide by zero.
+cannot open file 'count',FileNotFoundError,Check the file path and confirm that the file exists.
+No module named 'price',ModuleNotFoundError,Install the missing Python module using pip.
+invalid syntax in price,SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+index out of bounds,IndexError,Check the list or sequence index before accessing it.
+attribute lookup failed for 'count',AttributeError,Check whether the object supports the requested attribute or method.
+str object is not callable,TypeError,Check the data types and convert values if necessary.
+requested key 'count' is missing,KeyError,Check whether the requested key exists in the dictionary.
+invalid list index,IndexError,Check the list or sequence index before accessing it.
+index out of bounds,IndexError,Check the list or sequence index before accessing it.
+'price' object has no attribute 'split',AttributeError,Check whether the object supports the requested attribute or method.
+division operation failed because divisor is zero,ZeroDivisionError,Check the denominator and never divide by zero.
+cannot divide count by zero,ZeroDivisionError,Check the denominator and never divide by zero.
+unterminated string literal near 'price',SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+could not convert string to float: 'marks',ValueError,Check the input value and ensure it has the expected format.
+requested index does not exist,IndexError,Check the list or sequence index before accessing it.
+undefined object attribute 'student',AttributeError,Check whether the object supports the requested attribute or method.
+denominator cannot be zero,ZeroDivisionError,Check the denominator and never divide by zero.
+cannot find the file 'price',FileNotFoundError,Check the file path and confirm that the file exists.
+unterminated string literal near 'total',SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+missing file 'student',FileNotFoundError,Check the file path and confirm that the file exists.
+undefined variable 'student',NameError,Check whether the variable is defined before using it.
+attribute lookup failed for 'marks',AttributeError,Check whether the object supports the requested attribute or method.
+name 'total' was not declared,NameError,Check whether the variable is defined before using it.
+invalid list index,IndexError,Check the list or sequence index before accessing it.
+invalid literal for float conversion,ValueError,Check the input value and ensure it has the expected format.
+division by zero is not allowed,ZeroDivisionError,Check the denominator and never divide by zero.
+attempted modulo by zero,ZeroDivisionError,Check the denominator and never divide by zero.
+requested file 'price' is missing,FileNotFoundError,Check the file path and confirm that the file exists.
+No such file or directory: 'total',FileNotFoundError,Check the file path and confirm that the file exists.
+requested index does not exist,IndexError,Check the list or sequence index before accessing it.
+invalid literal for int() with base 10: 'marks',ValueError,Check the input value and ensure it has the expected format.
+import failed for module 'student',ModuleNotFoundError,Install the missing Python module using pip.
+required module 'marks' is missing,ModuleNotFoundError,Install the missing Python module using pip.
+key lookup failed for 'total',KeyError,Check whether the requested key exists in the dictionary.
+invalid literal for int() with base 10: 'price',ValueError,Check the input value and ensure it has the expected format.
+attribute 'marks' does not exist,AttributeError,Check whether the object supports the requested attribute or method.
+variable 'count' is not defined,NameError,Check whether the variable is defined before using it.
+unsupported operand type for total,TypeError,Check the data types and convert values if necessary.
+unsupported operand types for addition,TypeError,Check the data types and convert values if necessary.
+division operation failed because divisor is zero,ZeroDivisionError,Check the denominator and never divide by zero.
+undefined name 'count',NameError,Check whether the variable is defined before using it.
+module 'price' is unavailable,ModuleNotFoundError,Install the missing Python module using pip.
+unexpected EOF while parsing total,SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+integer division or modulo by zero,ZeroDivisionError,Check the denominator and never divide by zero.
+requested key 'marks' is missing,KeyError,Check whether the requested key exists in the dictionary.
+invalid value provided: 'student',ValueError,Check the input value and ensure it has the expected format.
+invalid syntax in student,SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+requested attribute 'total' is missing,AttributeError,Check whether the object supports the requested attribute or method.
+str object is not callable,TypeError,Check the data types and convert values if necessary.
+can only concatenate str and str,TypeError,Check the data types and convert values if necessary.
+expected an expression before 'price',SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+can only concatenate str and str,TypeError,Check the data types and convert values if necessary.
+missing dictionary entry 'price',KeyError,Check whether the requested key exists in the dictionary.
+requested file 'count' is missing,FileNotFoundError,Check the file path and confirm that the file exists.
+attempted modulo by zero,ZeroDivisionError,Check the denominator and never divide by zero.
+missing file 'marks',FileNotFoundError,Check the file path and confirm that the file exists.
+expected ':' after student,SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+sequence index out of range,IndexError,Check the list or sequence index before accessing it.
+value must be a valid number,ValueError,Check the input value and ensure it has the expected format.
+variable 'student' not found,NameError,Check whether the variable is defined before using it.
+int object is not callable,TypeError,Check the data types and convert values if necessary.
+key lookup failed for 'student',KeyError,Check whether the requested key exists in the dictionary.
+requested attribute 'student' is missing,AttributeError,Check whether the object supports the requested attribute or method.
+cannot divide price by zero,ZeroDivisionError,Check the denominator and never divide by zero.
+division by zero,ZeroDivisionError,Check the denominator and never divide by zero.
+Python package 'count' is not installed,ModuleNotFoundError,Install the missing Python module using pip.
+missing closing bracket near 'student',SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+invalid choice: 'price',ValueError,Check the input value and ensure it has the expected format.
+missing closing bracket near 'total',SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+string index out of range,IndexError,Check the list or sequence index before accessing it.
+undefined variable 'count',NameError,Check whether the variable is defined before using it.
+too many values to unpack,ValueError,Check the input value and ensure it has the expected format.
+index marks is out of range,IndexError,Check the list or sequence index before accessing it.
+cannot import module 'count',ModuleNotFoundError,Install the missing Python module using pip.
+import failed for module 'total',ModuleNotFoundError,Install the missing Python module using pip.
+cannot access attribute 'student',AttributeError,Check whether the object supports the requested attribute or method.
+cannot perform division with zero divisor,ZeroDivisionError,Check the denominator and never divide by zero.
+unexpected token 'marks',SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+requested module 'marks' is unavailable,ModuleNotFoundError,Install the missing Python module using pip.
+value must be a valid number,ValueError,Check the input value and ensure it has the expected format.
+attribute lookup failed for 'price',AttributeError,Check whether the object supports the requested attribute or method.
+cannot access attribute 'total',AttributeError,Check whether the object supports the requested attribute or method.
+cannot access name 'student',NameError,Check whether the variable is defined before using it.
+not enough values to unpack,ValueError,Check the input value and ensure it has the expected format.
+unterminated string literal near 'count',SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+"must be str, not int",TypeError,Check the data types and convert values if necessary.
+cannot import module 'price',ModuleNotFoundError,Install the missing Python module using pip.
+list index out of range,IndexError,Check the list or sequence index before accessing it.
+unmatched parenthesis near 'price',SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+cannot access name 'total',NameError,Check whether the variable is defined before using it.
+file 'student' not found,FileNotFoundError,Check the file path and confirm that the file exists.
+key 'student' does not exist,KeyError,Check whether the requested key exists in the dictionary.
+invalid syntax near 'total',SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+expected an expression before 'total',SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+object has no attribute 'total',AttributeError,Check whether the object supports the requested attribute or method.
+not enough values to unpack,ValueError,Check the input value and ensure it has the expected format.
+attribute 'price' does not exist,AttributeError,Check whether the object supports the requested attribute or method.
+tuple index out of range,IndexError,Check the list or sequence index before accessing it.
+unable to find module 'price',ModuleNotFoundError,Install the missing Python module using pip.
+not all arguments converted during string formatting,TypeError,Check the data types and convert values if necessary.
+invalid syntax near 'student',SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+key 'marks' does not exist,KeyError,Check whether the requested key exists in the dictionary.
+value must be a valid number,ValueError,Check the input value and ensure it has the expected format.
+'student' object has no attribute 'append',AttributeError,Check whether the object supports the requested attribute or method.
+name 'marks' does not exist,NameError,Check whether the variable is defined before using it.
+list index out of range,IndexError,Check the list or sequence index before accessing it.
+could not convert string to float: 'price',ValueError,Check the input value and ensure it has the expected format.
+invalid value for conversion: 'student',ValueError,Check the input value and ensure it has the expected format.
+invalid literal for int() with base 10: 'total',ValueError,Check the input value and ensure it has the expected format.
+int object is not callable,TypeError,Check the data types and convert values if necessary.
+expected an expression before 'student',SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+requested index does not exist,IndexError,Check the list or sequence index before accessing it.
+requested index does not exist,IndexError,Check the list or sequence index before accessing it.
+invalid choice: 'total',ValueError,Check the input value and ensure it has the expected format.
+requested attribute 'price' is missing,AttributeError,Check whether the object supports the requested attribute or method.
+unmatched parenthesis near 'count',SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+unexpected token 'price',SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+invalid syntax near 'price',SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+tuple index out of range,IndexError,Check the list or sequence index before accessing it.
+cannot perform division with zero divisor,ZeroDivisionError,Check the denominator and never divide by zero.
+missing method 'total',AttributeError,Check whether the object supports the requested attribute or method.
+sequence index out of range,IndexError,Check the list or sequence index before accessing it.
+cannot divide total by zero,ZeroDivisionError,Check the denominator and never divide by zero.
+key 'count' does not exist,KeyError,Check whether the requested key exists in the dictionary.
+Python package 'price' is not installed,ModuleNotFoundError,Install the missing Python module using pip.
+name 'count' is unknown,NameError,Check whether the variable is defined before using it.
+cannot divide marks by zero,ZeroDivisionError,Check the denominator and never divide by zero.
+name 'total' is unknown,NameError,Check whether the variable is defined before using it.
+'total' object has no attribute 'append',AttributeError,Check whether the object supports the requested attribute or method.
+unexpected EOF while parsing price,SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+No module named 'count',ModuleNotFoundError,Install the missing Python module using pip.
+Python package 'student' is not installed,ModuleNotFoundError,Install the missing Python module using pip.
+variable 'total' is not defined,NameError,Check whether the variable is defined before using it.
+unknown dictionary key 'marks',KeyError,Check whether the requested key exists in the dictionary.
+cannot find the file 'student',FileNotFoundError,Check the file path and confirm that the file exists.
+index total is out of range,IndexError,Check the list or sequence index before accessing it.
+cannot import module 'marks',ModuleNotFoundError,Install the missing Python module using pip.
+int object is not callable,TypeError,Check the data types and convert values if necessary.
+could not convert string to integer,ValueError,Check the input value and ensure it has the expected format.
+float division by zero,ZeroDivisionError,Check the denominator and never divide by zero.
+not enough values to unpack,ValueError,Check the input value and ensure it has the expected format.
+cannot open file 'student',FileNotFoundError,Check the file path and confirm that the file exists.
+module 'price' not found,ModuleNotFoundError,Install the missing Python module using pip.
+dictionary key 'count' not found,KeyError,Check whether the requested key exists in the dictionary.
+list index out of range,IndexError,Check the list or sequence index before accessing it.
+cannot open file 'total',FileNotFoundError,Check the file path and confirm that the file exists.
+unable to find module 'student',ModuleNotFoundError,Install the missing Python module using pip.
+cannot find the file 'count',FileNotFoundError,Check the file path and confirm that the file exists.
+requested file 'student' is missing,FileNotFoundError,Check the file path and confirm that the file exists.
+missing Python package 'total',ModuleNotFoundError,Install the missing Python module using pip.
+list indices must be integers,TypeError,Check the data types and convert values if necessary.
+division operation failed because divisor is zero,ZeroDivisionError,Check the denominator and never divide by zero.
+value must be a valid number,ValueError,Check the input value and ensure it has the expected format.
+str object is not callable,TypeError,Check the data types and convert values if necessary.
+int object is not callable,TypeError,Check the data types and convert values if necessary.
+zero division error,ZeroDivisionError,Check the denominator and never divide by zero.
+requested attribute 'marks' is missing,AttributeError,Check whether the object supports the requested attribute or method.
+invalid value for conversion: 'marks',ValueError,Check the input value and ensure it has the expected format.
+variable 'marks' not found,NameError,Check whether the variable is defined before using it.
+attribute 'student' does not exist,AttributeError,Check whether the object supports the requested attribute or method.
+requested module 'total' is unavailable,ModuleNotFoundError,Install the missing Python module using pip.
+sequence index out of range,IndexError,Check the list or sequence index before accessing it.
+cannot access name 'count',NameError,Check whether the variable is defined before using it.
+sequence index out of range,IndexError,Check the list or sequence index before accessing it.
+dictionary key 'student' not found,KeyError,Check whether the requested key exists in the dictionary.
+module 'total' not found,ModuleNotFoundError,Install the missing Python module using pip.
+file path 'total' is invalid,FileNotFoundError,Check the file path and confirm that the file exists.
+NameError: name 'count' is not defined,NameError,Check whether the variable is defined before using it.
+division by zero,ZeroDivisionError,Check the denominator and never divide by zero.
+key 'total' does not exist,KeyError,Check whether the requested key exists in the dictionary.
+file 'price' not found,FileNotFoundError,Check the file path and confirm that the file exists.
+name 'total' is not defined,NameError,Check whether the variable is defined before using it.
+zero division error,ZeroDivisionError,Check the denominator and never divide by zero.
+denominator cannot be zero,ZeroDivisionError,Check the denominator and never divide by zero.
+list indices must be integers,TypeError,Check the data types and convert values if necessary.
+key lookup failed for 'price',KeyError,Check whether the requested key exists in the dictionary.
+failed to open 'student',FileNotFoundError,Check the file path and confirm that the file exists.
+invalid syntax in marks,SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+required module 'count' is missing,ModuleNotFoundError,Install the missing Python module using pip.
+missing file 'count',FileNotFoundError,Check the file path and confirm that the file exists.
+'student',KeyError,Check whether the requested key exists in the dictionary.
+can only concatenate str (not int) to str,TypeError,Check the data types and convert values if necessary.
+integer division or modulo by zero,ZeroDivisionError,Check the denominator and never divide by zero.
+not all arguments converted during string formatting,TypeError,Check the data types and convert values if necessary.
+integer division or modulo by zero,ZeroDivisionError,Check the denominator and never divide by zero.
+undefined object attribute 'total',AttributeError,Check whether the object supports the requested attribute or method.
+name 'price' is not defined,NameError,Check whether the variable is defined before using it.
+expected ':' after count,SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+list indices must be integers,TypeError,Check the data types and convert values if necessary.
+not enough values to unpack,ValueError,Check the input value and ensure it has the expected format.
+undefined object attribute 'price',AttributeError,Check whether the object supports the requested attribute or method.
+missing closing bracket near 'marks',SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+expected ':' after total,SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+specified file does not exist: 'marks',FileNotFoundError,Check the file path and confirm that the file exists.
+'count' object has no attribute 'append',AttributeError,Check whether the object supports the requested attribute or method.
+cannot access attribute 'price',AttributeError,Check whether the object supports the requested attribute or method.
+unsupported operand type for marks,TypeError,Check the data types and convert values if necessary.
+NameError: name 'total' is not defined,NameError,Check whether the variable is defined before using it.
+division operation failed because divisor is zero,ZeroDivisionError,Check the denominator and never divide by zero.
+list assignment index out of range,IndexError,Check the list or sequence index before accessing it.
+zero division error,ZeroDivisionError,Check the denominator and never divide by zero.
+invalid literal for float conversion,ValueError,Check the input value and ensure it has the expected format.
+'total' object has no attribute 'split',AttributeError,Check whether the object supports the requested attribute or method.
+missing dictionary entry 'total',KeyError,Check whether the requested key exists in the dictionary.
+missing dictionary entry 'student',KeyError,Check whether the requested key exists in the dictionary.
+name 'student' is unknown,NameError,Check whether the variable is defined before using it.
+file 'total' not found,FileNotFoundError,Check the file path and confirm that the file exists.
+invalid syntax after 'student',SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+expected ':' after marks,SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+class has no attribute 'count',AttributeError,Check whether the object supports the requested attribute or method.
+unsupported operand types for addition,TypeError,Check the data types and convert values if necessary.
+unsupported operand type for price,TypeError,Check the data types and convert values if necessary.
+name 'count' was not declared,NameError,Check whether the variable is defined before using it.
+name 'price' does not exist,NameError,Check whether the variable is defined before using it.
+division by zero,ZeroDivisionError,Check the denominator and never divide by zero.
+float division by zero,ZeroDivisionError,Check the denominator and never divide by zero.
+object of type int has no len(),TypeError,Check the data types and convert values if necessary.
+import failed for module 'price',ModuleNotFoundError,Install the missing Python module using pip.
+class has no attribute 'student',AttributeError,Check whether the object supports the requested attribute or method.
+invalid literal for int() with base 10: 'count',ValueError,Check the input value and ensure it has the expected format.
+division by zero is not allowed,ZeroDivisionError,Check the denominator and never divide by zero.
+too many values to unpack,ValueError,Check the input value and ensure it has the expected format.
+division by zero is not allowed,ZeroDivisionError,Check the denominator and never divide by zero.
+invalid list index,IndexError,Check the list or sequence index before accessing it.
+denominator cannot be zero,ZeroDivisionError,Check the denominator and never divide by zero.
+invalid syntax in count,SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+list assignment index out of range,IndexError,Check the list or sequence index before accessing it.
+unexpected token 'student',SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+missing method 'price',AttributeError,Check whether the object supports the requested attribute or method.
+object of type int has no len(),TypeError,Check the data types and convert values if necessary.
+could not convert string to integer,ValueError,Check the input value and ensure it has the expected format.
+specified file does not exist: 'count',FileNotFoundError,Check the file path and confirm that the file exists.
+invalid literal for int() with base 10: 'student',ValueError,Check the input value and ensure it has the expected format.
+integer division or modulo by zero,ZeroDivisionError,Check the denominator and never divide by zero.
+requested file 'total' is missing,FileNotFoundError,Check the file path and confirm that the file exists.
+requested module 'price' is unavailable,ModuleNotFoundError,Install the missing Python module using pip.
+Python package 'total' is not installed,ModuleNotFoundError,Install the missing Python module using pip.
+missing Python package 'student',ModuleNotFoundError,Install the missing Python module using pip.
+cannot perform division with zero divisor,ZeroDivisionError,Check the denominator and never divide by zero.
+tuple index out of range,IndexError,Check the list or sequence index before accessing it.
+name 'marks' is unknown,NameError,Check whether the variable is defined before using it.
+array index out of range,IndexError,Check the list or sequence index before accessing it.
+could not convert string to float: 'total',ValueError,Check the input value and ensure it has the expected format.
+missing key 'price',KeyError,Check whether the requested key exists in the dictionary.
+unmatched parenthesis near 'student',SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+index student is out of range,IndexError,Check the list or sequence index before accessing it.
+cannot access name 'marks',NameError,Check whether the variable is defined before using it.
+key 'price' does not exist,KeyError,Check whether the requested key exists in the dictionary.
+No module named 'total',ModuleNotFoundError,Install the missing Python module using pip.
+unterminated string literal near 'student',SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+attempted modulo by zero,ZeroDivisionError,Check the denominator and never divide by zero.
+No module named 'student',ModuleNotFoundError,Install the missing Python module using pip.
+missing closing bracket near 'count',SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+array index out of range,IndexError,Check the list or sequence index before accessing it.
+unexpected EOF while parsing marks,SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+invalid literal for float conversion,ValueError,Check the input value and ensure it has the expected format.
+'count' object has no attribute 'split',AttributeError,Check whether the object supports the requested attribute or method.
+unexpected token 'count',SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+cannot access attribute 'marks',AttributeError,Check whether the object supports the requested attribute or method.
+zero division error,ZeroDivisionError,Check the denominator and never divide by zero.
+"must be str, not int",TypeError,Check the data types and convert values if necessary.
+object has no attribute 'price',AttributeError,Check whether the object supports the requested attribute or method.
+cannot open file 'price',FileNotFoundError,Check the file path and confirm that the file exists.
+undefined name 'price',NameError,Check whether the variable is defined before using it.
+file path 'price' is invalid,FileNotFoundError,Check the file path and confirm that the file exists.
+failed to open 'count',FileNotFoundError,Check the file path and confirm that the file exists.
+invalid syntax in total,SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+array index out of range,IndexError,Check the list or sequence index before accessing it.
+cannot find the file 'marks',FileNotFoundError,Check the file path and confirm that the file exists.
+tuple index out of range,IndexError,Check the list or sequence index before accessing it.
+unable to find key 'price',KeyError,Check whether the requested key exists in the dictionary.
+dictionary has no key 'count',KeyError,Check whether the requested key exists in the dictionary.
+list indices must be integers,TypeError,Check the data types and convert values if necessary.
+dictionary has no key 'price',KeyError,Check whether the requested key exists in the dictionary.
+specified file does not exist: 'total',FileNotFoundError,Check the file path and confirm that the file exists.
+could not convert string to integer,ValueError,Check the input value and ensure it has the expected format.
+invalid syntax near 'count',SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+attribute lookup failed for 'student',AttributeError,Check whether the object supports the requested attribute or method.
+can only concatenate str (not int) to str,TypeError,Check the data types and convert values if necessary.
+expected an expression before 'marks',SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+missing method 'count',AttributeError,Check whether the object supports the requested attribute or method.
+requested index does not exist,IndexError,Check the list or sequence index before accessing it.
+required module 'total' is missing,ModuleNotFoundError,Install the missing Python module using pip.
+index price is out of range,IndexError,Check the list or sequence index before accessing it.
+requested file 'marks' is missing,FileNotFoundError,Check the file path and confirm that the file exists.
+name 'marks' was not declared,NameError,Check whether the variable is defined before using it.
+undefined name 'total',NameError,Check whether the variable is defined before using it.
+cannot import module 'total',ModuleNotFoundError,Install the missing Python module using pip.
+can only concatenate str and str,TypeError,Check the data types and convert values if necessary.
+division by zero is not allowed,ZeroDivisionError,Check the denominator and never divide by zero.
+dictionary has no key 'total',KeyError,Check whether the requested key exists in the dictionary.
+missing file 'price',FileNotFoundError,Check the file path and confirm that the file exists.
+unable to locate 'price',FileNotFoundError,Check the file path and confirm that the file exists.
+requested attribute 'count' is missing,AttributeError,Check whether the object supports the requested attribute or method.
+'total',KeyError,Check whether the requested key exists in the dictionary.
+division operation failed because divisor is zero,ZeroDivisionError,Check the denominator and never divide by zero.
+variable 'total' not found,NameError,Check whether the variable is defined before using it.
+key lookup failed for 'marks',KeyError,Check whether the requested key exists in the dictionary.
+int object is not callable,TypeError,Check the data types and convert values if necessary.
+zero division error,ZeroDivisionError,Check the denominator and never divide by zero.
+invalid literal for float conversion,ValueError,Check the input value and ensure it has the expected format.
+unable to find module 'marks',ModuleNotFoundError,Install the missing Python module using pip.
+name 'student' was not declared,NameError,Check whether the variable is defined before using it.
+object has no attribute 'marks',AttributeError,Check whether the object supports the requested attribute or method.
+array index out of range,IndexError,Check the list or sequence index before accessing it.
+file 'count' not found,FileNotFoundError,Check the file path and confirm that the file exists.
+requested key 'price' is missing,KeyError,Check whether the requested key exists in the dictionary.
+undefined object attribute 'marks',AttributeError,Check whether the object supports the requested attribute or method.
+unable to find key 'marks',KeyError,Check whether the requested key exists in the dictionary.
+name 'count' does not exist,NameError,Check whether the variable is defined before using it.
+key lookup failed for 'count',KeyError,Check whether the requested key exists in the dictionary.
+unmatched parenthesis near 'total',SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+unexpected token 'total',SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+unknown dictionary key 'student',KeyError,Check whether the requested key exists in the dictionary.
+module 'total' is unavailable,ModuleNotFoundError,Install the missing Python module using pip.
+string index out of range,IndexError,Check the list or sequence index before accessing it.
+unsupported operand types for addition,TypeError,Check the data types and convert values if necessary.
+unexpected EOF while parsing count,SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+unknown dictionary key 'count',KeyError,Check whether the requested key exists in the dictionary.
+unmatched parenthesis near 'marks',SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+module 'student' not found,ModuleNotFoundError,Install the missing Python module using pip.
+list indices must be integers,TypeError,Check the data types and convert values if necessary.
+object has no attribute 'student',AttributeError,Check whether the object supports the requested attribute or method.
+import failed for module 'marks',ModuleNotFoundError,Install the missing Python module using pip.
+name 'marks' is not defined,NameError,Check whether the variable is defined before using it.
+attribute lookup failed for 'total',AttributeError,Check whether the object supports the requested attribute or method.
+object has no attribute 'count',AttributeError,Check whether the object supports the requested attribute or method.
+index out of bounds,IndexError,Check the list or sequence index before accessing it.
+No such file or directory: 'price',FileNotFoundError,Check the file path and confirm that the file exists.
+invalid choice: 'count',ValueError,Check the input value and ensure it has the expected format.
+string index out of range,IndexError,Check the list or sequence index before accessing it.
+invalid value provided: 'count',ValueError,Check the input value and ensure it has the expected format.
+invalid syntax after 'price',SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+module 'count' not found,ModuleNotFoundError,Install the missing Python module using pip.
+file path 'student' is invalid,FileNotFoundError,Check the file path and confirm that the file exists.
+missing Python package 'price',ModuleNotFoundError,Install the missing Python module using pip.
+list index out of range,IndexError,Check the list or sequence index before accessing it.
+attempted modulo by zero,ZeroDivisionError,Check the denominator and never divide by zero.
+variable 'marks' is not defined,NameError,Check whether the variable is defined before using it.
+file 'marks' not found,FileNotFoundError,Check the file path and confirm that the file exists.
+integer division or modulo by zero,ZeroDivisionError,Check the denominator and never divide by zero.
+index count is out of range,IndexError,Check the list or sequence index before accessing it.
+string index out of range,IndexError,Check the list or sequence index before accessing it.
+name 'student' does not exist,NameError,Check whether the variable is defined before using it.
+undefined variable 'total',NameError,Check whether the variable is defined before using it.
+undefined variable 'price',NameError,Check whether the variable is defined before using it.
+too many values to unpack,ValueError,Check the input value and ensure it has the expected format.
+No such file or directory: 'student',FileNotFoundError,Check the file path and confirm that the file exists.
+variable 'count' not found,NameError,Check whether the variable is defined before using it.
+denominator cannot be zero,ZeroDivisionError,Check the denominator and never divide by zero.
+expected ':' after price,SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+missing closing bracket near 'price',SyntaxError,"Check Python syntax, brackets, colons and quotation marks."
+failed to open 'price',FileNotFoundError,Check the file path and confirm that the file exists.
+can only concatenate str (not int) to str,TypeError,Check the data types and convert values if necessary.
+requested module 'student' is unavailable,ModuleNotFoundError,Install the missing Python module using pip.
+object of type int has no len(),TypeError,Check the data types and convert values if necessary.
+string index out of range,IndexError,Check the list or sequence index before accessing it.
+list assignment index out of range,IndexError,Check the list or sequence index before accessing it.
+index out of bounds,IndexError,Check the list or sequence index before accessing it.
+requested module 'count' is unavailable,ModuleNotFoundError,Install the missing Python module using pip.
+variable 'student' is not defined,NameError,Check whether the variable is defined before using it.
+unsupported operand type for student,TypeError,Check the data types and convert values if necessary.
+specified file does not exist: 'student',FileNotFoundError,Check the file path and confirm that the file exists.
